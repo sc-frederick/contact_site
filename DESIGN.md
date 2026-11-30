@@ -319,17 +319,20 @@ The system uses **Lucide** (ISC license, https://lucide.dev/) as its single icon
 
 ### Motion and printed artwork
 
-Motion follows the print materials: dithered portrait ink, violet and green
-contours, project diagrams, a drafting grid, and contact signal rings. Keep
-artwork in dedicated regions so text, links, and form fields remain easy to use.
-Project cards stay typographic: a status label, a serif title, a short
-summary, and the leading technologies. The timeline marks the experience
-currently being read. Cursor pixels stay in the page margins.
+Motion follows the print materials: an ink-on-paper duotone portrait that
+returns to colour on hover, hairline violet and green contours, project
+diagrams, a drafting grid, and contact signal rings. Keep artwork in dedicated
+regions so text, links, and form fields remain easy to use. Project cards stay
+typographic: a status label, a serif title, a short summary, and the leading
+technologies. The timeline marks the experience currently being read. Cursor
+pixels stay in the page margins.
 
-Render static artwork first. WebGL2 adds motion when available, with canvases
-active only while visible. Honor reduced motion and the footer's Pause motion
-control. Touch devices keep the artwork without cursor interactions. The
-contact ripple follows a confirmed successful submission and plays once.
+Artwork is drawn as fine anti-aliased hairlines, never as visible dither or
+halftone dots. Render static artwork first. WebGL2 adds motion when available,
+with canvases active only while visible. Honor reduced motion and the footer's
+Pause motion control. Touch devices keep the artwork without cursor
+interactions. The contact ripple follows a confirmed successful submission and
+plays once.
 
 ## Do's and Don'ts
 

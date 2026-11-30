@@ -1,10 +1,4 @@
 /* Printed materials carry motion; the page's reading and input surfaces stay still. */
-@property --reveal-radius {
-  syntax: '<length>';
-  inherits: true;
-  initial-value: 0px;
-}
-
 .shader-surface {
   position: absolute;
   inset: 0;
@@ -58,49 +52,21 @@ button.motion-control:hover {
   width: 100%;
   height: 100%;
   overflow: hidden;
-  --reveal-x: 50%;
-  --reveal-y: 50%;
-  --reveal-radius: 0px;
-  transition: --reveal-radius 320ms cubic-bezier(0.16, 1, 0.3, 1);
-}
-.portrait-reveal[data-reveal='true'] {
-  --reveal-radius: 112px;
 }
 .portrait-print {
   position: absolute;
   inset: 0;
   pointer-events: none;
-  mask-image: radial-gradient(
-    circle at var(--reveal-x) var(--reveal-y),
-    transparent calc(var(--reveal-radius) * 0.8),
-    #000 var(--reveal-radius)
-  );
+  transition: opacity 600ms cubic-bezier(0.25, 1, 0.5, 1);
 }
-/* Without hover there is no reveal, so touch devices see the photograph. */
-@media (hover: none) {
-  .portrait-print {
-    display: none;
+/* Hovering the tile lifts the ink and shows the photograph in colour. */
+@media (hover: hover) and (pointer: fine) {
+  .mp-feature-tile:hover .portrait-print {
+    opacity: 0;
   }
 }
 .portrait-filter {
   position: absolute;
-}
-.portrait-hint {
-  position: absolute;
-  bottom: 16px;
-  left: 16px;
-  padding: 6px 11px;
-  border: 1px solid rgba(247, 241, 223, 0.35);
-  border-radius: var(--radius-pill);
-  background: rgba(16, 16, 16, 0.85);
-  color: var(--color-on-ink);
-  font-size: 11px;
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity 180ms ease-out;
-}
-.portrait-reveal:not([data-reveal='true']) .portrait-hint {
-  opacity: 1;
 }
 
 .ink-artwork {
@@ -547,16 +513,12 @@ body:has(.project-dialog[open]) {
 
 @media (prefers-reduced-motion: reduce) {
   .shader-surface,
-  .portrait-reveal,
-  .portrait-hint,
+  .portrait-print,
   .timeline-node,
   .timeline-tracker {
     transition: none;
   }
   .pixel-trail {
-    display: none;
-  }
-  .portrait-print {
     display: none;
   }
 }
@@ -566,7 +528,6 @@ body:has(.project-dialog[open]) {
   .motion-control,
   .shader-surface,
   .portrait-print,
-  .portrait-hint,
   .timeline-tracker {
     display: none;
   }
