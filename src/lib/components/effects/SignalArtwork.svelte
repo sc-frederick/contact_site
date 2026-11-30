@@ -14,16 +14,15 @@
   aria-hidden="true"
 >
   <svg viewBox="0 0 420 240" class="print-artwork">
-    <g fill="none" stroke="#86f46a"
-      >{#each [18, 42, 68, 96, 126, 158, 192] as r, i (r)}<circle
+    <g fill="none" stroke="#86f46a" stroke-width="1"
+      >{#each [30, 60, 90, 120, 150, 180] as r, i (r)}<circle
           cx="210"
           cy="170"
           {r}
-          opacity={0.6 - i * 0.07}
-          stroke-dasharray="1 5"
-          stroke-width="2"
+          opacity={0.55 - i * 0.08}
         />{/each}</g
     >
+    <circle cx="210" cy="170" r="5" fill="#86f46a" opacity="0.9" />
   </svg>
   <ShaderSurface scene="signal" />
   <span class="signal-outgoing"></span>
