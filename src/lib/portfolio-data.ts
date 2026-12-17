@@ -43,7 +43,7 @@ export const portfolioItems: readonly PortfolioItem[] = [
     id: 1,
     title: 'Forewit',
     summary:
-      'Electrical calculations for buildings: panel schedules, riser diagrams, voltage drop, fault current, and Article 220 loads. Live as a demo, with an MCP server for agents.',
+      'Electrical calculations for buildings: panel schedules, riser diagrams, voltage drop, fault current, and Article 220 loads. In development, with a public demo and an MCP server for agents.',
     description:
       'Electrical calculations for buildings: panel schedules, riser diagrams, voltage drop, available fault current, and NEC Article 220 loads. The public demo runs them in a web app, and agents connect through MCP to the same project data. Voltage drop, fault current, and load results stay flagged until their table values are checked against the code book. Next is a source-available library and CLI that turns a project into its schedules, diagrams, and reports as files. A paid hosted API is planned.',
     image: {
@@ -53,7 +53,7 @@ export const portfolioItems: readonly PortfolioItem[] = [
       height: 875,
       alt: 'Forewit demo: panel schedule H-1 with circuits, breaker sizes, voltage drop, and an issues sidebar',
     },
-    status: 'Live',
+    status: 'In development',
     owner: 'Surfside Software',
     project_url: 'https://surfside-software.com/forewit',
     github_url: null,
