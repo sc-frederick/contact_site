@@ -37,6 +37,7 @@ export const portfolioItems: readonly PortfolioItem[] = [
     project_url: 'https://www.npmjs.com/package/tsdraft',
     github_url: 'https://github.com/Surfside-Software/tsdraft',
     technologies: ['TypeScript', 'DXF', 'SVG', 'Node.js'],
+    highlighted: true,
     display_order: 1,
   },
   {
@@ -67,7 +68,6 @@ export const portfolioItems: readonly PortfolioItem[] = [
       'Alchemy',
       'MCP',
     ],
-    highlighted: true,
     display_order: 2,
   },
   {
