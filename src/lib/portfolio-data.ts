@@ -34,7 +34,7 @@ export const portfolioItems: readonly PortfolioItem[] = [
     },
     status: 'Live',
     owner: 'Surfside Software',
-    project_url: 'https://www.npmjs.com/package/tsdraft',
+    project_url: 'https://tsdraft.com',
     github_url: 'https://github.com/Surfside-Software/tsdraft',
     technologies: ['TypeScript', 'DXF', 'SVG', 'Node.js'],
     highlighted: true,
