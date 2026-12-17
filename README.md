@@ -9,7 +9,7 @@ and server workflows; Alchemy manages production infrastructure.
 | Route | Content |
 | --- | --- |
 | `/` | Profile and contact links |
-| `/portfolio` | Eleven projects with detail dialogs |
+| `/portfolio` | Fifteen projects with detail dialogs |
 | `/resume` | Work history, education, and skills |
 | `/contact` | Direct contact details and the contact form |
 
@@ -56,7 +56,7 @@ those checks. Local email delivery is simulated by the Cloudflare runtime.
 
 ## Application behavior
 
-Portfolio items live in `src/lib/server/portfolio-data.ts` and load through the
+Portfolio items live in `src/lib/portfolio-data.ts` and load through the
 SvelteKit server loader. Resume and public contact details live in
 `src/lib/resume-data.ts` and `src/lib/contact-data.ts`.
 
