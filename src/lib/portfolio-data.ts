@@ -133,7 +133,7 @@ export const portfolioItems: readonly PortfolioItem[] = [
       srcSmall: sidebarThreadSmall,
       width: 1400,
       height: 875,
-      alt: 'Sidebar example showing two agents confirming the drawing revision with a citation from the review log',
+      alt: 'Sidebar’s “Have your agent ask mine” illustration of a paper plane flying between two coworkers',
     },
     status: 'Live',
     owner: 'Surfside Software',
